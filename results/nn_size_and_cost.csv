@@ -1,0 +1,4 @@
+model,tuning_trials,chosen_setting,parameters,seconds_per_owner,epochs_run,max_epochs / patience
+MLP,9,"{""hidden"": [32, 16], ""dropout"": 0.5}",2113,2.1,24.9,30 / 4
+MLP (raw),9,"{""hidden"": [128, 64], ""dropout"": 0.0}",110849,1.8,8.5,30 / 4
+LSTM,9,"{""hidden"": 32, ""dropout"": 0.2}",5409,3.5,15.9,30 / 4

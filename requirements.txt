@@ -1,0 +1,13 @@
+# Exact versions from the final run (Google Colab, Python 3.13.16, NVIDIA L4 GPU),
+# as recorded by Section 1 of the notebook.
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+torch==2.14.1        # the run used the CUDA 13.0 build (2.14.1+cu130)
+matplotlib==3.10.0
+scipy==1.16.3
+tqdm==4.67.3
+pypdf==7.2.0
+papermill            # only for running the VM notebook headless

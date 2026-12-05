@@ -1,0 +1,20 @@
+# Raw data: not redistributable (H-MOG Terms of Use)
+public_dataset/
+hmog_dataset.zip
+*.zip
+
+# Large intermediate files the notebooks rebuild
+windows_features.parquet
+sessions_split.csv
+results*/raw_windows_100x8.npy
+results*/test_predictions.parquet
+
+# Paper build output
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.pdf
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

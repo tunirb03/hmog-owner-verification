@@ -1,0 +1,7 @@
+group,mean,std,rf_builtin_share
+all accelerometer,0.3437,0.0747,
+accelerometer magnitude,0.1831,0.1303,0.3371
+accelerometer x/y/z,0.1584,0.0865,0.4395
+all gyroscope,0.0498,0.0477,
+gyroscope x/y/z,0.0393,0.0375,0.1799
+gyroscope magnitude,0.0015,0.0074,0.0434

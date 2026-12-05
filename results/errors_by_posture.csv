@@ -1,0 +1,9 @@
+,EER,EER,FAR,FAR,FRR,FRR
+posture,sitting,walking,sitting,walking,sitting,walking
+model,,,,,,
+LR (class weights),0.255,0.157,0.243,0.175,0.314,0.148
+KNN,0.234,0.144,0.196,0.209,0.283,0.102
+Random forest,0.216,0.137,0.177,0.199,0.281,0.102
+MLP,0.248,0.135,0.218,0.182,0.324,0.1
+MLP (raw),0.264,0.158,0.232,0.201,0.329,0.122
+LSTM,0.267,0.188,0.248,0.21,0.363,0.171

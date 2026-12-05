@@ -1,0 +1,4 @@
+comparison,what differs,mean AUC,mean EER,first wins (owners),sign test p
+MLP vs MLP (raw),"input only: 48 stats vs 800 raw numbers, same network",0.883 vs 0.864,19.7% vs 21.5%,9 of 10,0.0215
+MLP (raw) vs LSTM,"network only: flat MLP vs LSTM, same raw input",0.864 vs 0.839,21.5% vs 23.1%,7 of 10,0.3438
+MLP vs LSTM,both differ (the original comparison),0.883 vs 0.839,19.7% vs 23.1%,9 of 10,0.0215

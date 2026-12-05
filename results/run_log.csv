@@ -1,0 +1,91 @@
+owner,model,seconds,settings,epochs_run,best_epoch,n_params,learning_rate,batch_size,optimizer,max_epochs,early_stop_patience,loss,hardware
+100669,Always stranger,0.0,{},,,,,,,,,,
+100669,Random guess,0.0,{},,,,,,,,,,
+100669,LR (no weighting),2.0,"{""C"": 10}",,,,,,,,,,
+100669,LR (class weights),3.2,"{""C"": 10}",,,,,,,,,,
+100669,KNN,3.6,"{""k"": 45}",,,,,,,,,,
+100669,Random forest,16.6,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+100669,MLP,2.5,"{""hidden"": [32, 16], ""dropout"": 0.5}",30.0,26.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+100669,MLP (raw),2.1,"{""hidden"": [128, 64], ""dropout"": 0.0}",8.0,4.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+100669,LSTM,3.2,"{""hidden"": 32, ""dropout"": 0.2}",14.0,10.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+151985,Always stranger,0.0,{},,,,,,,,,,
+151985,Random guess,0.0,{},,,,,,,,,,
+151985,LR (no weighting),2.5,"{""C"": 10}",,,,,,,,,,
+151985,LR (class weights),3.1,"{""C"": 10}",,,,,,,,,,
+151985,KNN,3.4,"{""k"": 45}",,,,,,,,,,
+151985,Random forest,16.8,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+151985,MLP,2.5,"{""hidden"": [32, 16], ""dropout"": 0.5}",30.0,29.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+151985,MLP (raw),1.8,"{""hidden"": [128, 64], ""dropout"": 0.0}",9.0,5.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+151985,LSTM,2.9,"{""hidden"": 32, ""dropout"": 0.2}",12.0,8.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+171538,Always stranger,0.0,{},,,,,,,,,,
+171538,Random guess,0.0,{},,,,,,,,,,
+171538,LR (no weighting),2.0,"{""C"": 10}",,,,,,,,,,
+171538,LR (class weights),3.0,"{""C"": 10}",,,,,,,,,,
+171538,KNN,4.1,"{""k"": 45}",,,,,,,,,,
+171538,Random forest,17.5,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+171538,MLP,1.2,"{""hidden"": [32, 16], ""dropout"": 0.5}",14.0,10.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+171538,MLP (raw),1.5,"{""hidden"": [128, 64], ""dropout"": 0.0}",5.0,1.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+171538,LSTM,3.9,"{""hidden"": 32, ""dropout"": 0.2}",19.0,15.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+180679,Always stranger,0.0,{},,,,,,,,,,
+180679,Random guess,0.0,{},,,,,,,,,,
+180679,LR (no weighting),2.8,"{""C"": 10}",,,,,,,,,,
+180679,LR (class weights),3.4,"{""C"": 10}",,,,,,,,,,
+180679,KNN,3.4,"{""k"": 45}",,,,,,,,,,
+180679,Random forest,17.0,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+180679,MLP,2.5,"{""hidden"": [32, 16], ""dropout"": 0.5}",30.0,29.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+180679,MLP (raw),2.0,"{""hidden"": [128, 64], ""dropout"": 0.0}",11.0,7.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+180679,LSTM,3.3,"{""hidden"": 32, ""dropout"": 0.2}",15.0,11.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+186676,Always stranger,0.0,{},,,,,,,,,,
+186676,Random guess,0.0,{},,,,,,,,,,
+186676,LR (no weighting),1.8,"{""C"": 10}",,,,,,,,,,
+186676,LR (class weights),3.3,"{""C"": 10}",,,,,,,,,,
+186676,KNN,3.4,"{""k"": 45}",,,,,,,,,,
+186676,Random forest,14.8,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+186676,MLP,2.0,"{""hidden"": [32, 16], ""dropout"": 0.5}",24.0,20.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+186676,MLP (raw),1.8,"{""hidden"": [128, 64], ""dropout"": 0.0}",9.0,5.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+186676,LSTM,3.5,"{""hidden"": 32, ""dropout"": 0.2}",16.0,12.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+201848,Always stranger,0.0,{},,,,,,,,,,
+201848,Random guess,0.0,{},,,,,,,,,,
+201848,LR (no weighting),2.3,"{""C"": 10}",,,,,,,,,,
+201848,LR (class weights),2.6,"{""C"": 10}",,,,,,,,,,
+201848,KNN,3.5,"{""k"": 45}",,,,,,,,,,
+201848,Random forest,14.8,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+201848,MLP,2.3,"{""hidden"": [32, 16], ""dropout"": 0.5}",27.0,23.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+201848,MLP (raw),1.7,"{""hidden"": [128, 64], ""dropout"": 0.0}",7.0,3.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+201848,LSTM,3.0,"{""hidden"": 32, ""dropout"": 0.2}",13.0,9.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+207696,Always stranger,0.0,{},,,,,,,,,,
+207696,Random guess,0.0,{},,,,,,,,,,
+207696,LR (no weighting),1.5,"{""C"": 10}",,,,,,,,,,
+207696,LR (class weights),2.8,"{""C"": 10}",,,,,,,,,,
+207696,KNN,3.9,"{""k"": 45}",,,,,,,,,,
+207696,Random forest,15.3,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+207696,MLP,2.3,"{""hidden"": [32, 16], ""dropout"": 0.5}",26.0,22.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+207696,MLP (raw),1.8,"{""hidden"": [128, 64], ""dropout"": 0.0}",9.0,5.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+207696,LSTM,3.7,"{""hidden"": 32, ""dropout"": 0.2}",17.0,13.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+218719,Always stranger,0.0,{},,,,,,,,,,
+218719,Random guess,0.0,{},,,,,,,,,,
+218719,LR (no weighting),2.0,"{""C"": 10}",,,,,,,,,,
+218719,LR (class weights),3.8,"{""C"": 10}",,,,,,,,,,
+218719,KNN,3.5,"{""k"": 45}",,,,,,,,,,
+218719,Random forest,14.2,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+218719,MLP,2.5,"{""hidden"": [32, 16], ""dropout"": 0.5}",28.0,24.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+218719,MLP (raw),2.1,"{""hidden"": [128, 64], ""dropout"": 0.0}",12.0,8.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+218719,LSTM,3.8,"{""hidden"": 32, ""dropout"": 0.2}",18.0,14.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+219303,Always stranger,0.0,{},,,,,,,,,,
+219303,Random guess,0.0,{},,,,,,,,,,
+219303,LR (no weighting),1.2,"{""C"": 10}",,,,,,,,,,
+219303,LR (class weights),2.6,"{""C"": 10}",,,,,,,,,,
+219303,KNN,3.8,"{""k"": 45}",,,,,,,,,,
+219303,Random forest,16.6,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+219303,MLP,2.6,"{""hidden"": [32, 16], ""dropout"": 0.5}",30.0,27.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+219303,MLP (raw),1.9,"{""hidden"": [128, 64], ""dropout"": 0.0}",10.0,6.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+219303,LSTM,5.2,"{""hidden"": 32, ""dropout"": 0.2}",28.0,24.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+220962,Always stranger,0.0,{},,,,,,,,,,
+220962,Random guess,0.0,{},,,,,,,,,,
+220962,LR (no weighting),2.1,"{""C"": 10}",,,,,,,,,,
+220962,LR (class weights),2.7,"{""C"": 10}",,,,,,,,,,
+220962,KNN,4.1,"{""k"": 45}",,,,,,,,,,
+220962,Random forest,15.1,"{""n_estimators"": 300, ""max_depth"": null, ""imbalance"": ""SMOTE""}",,,,,,,,,,
+220962,MLP,0.9,"{""hidden"": [32, 16], ""dropout"": 0.5}",10.0,6.0,2113.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+220962,MLP (raw),1.5,"{""hidden"": [128, 64], ""dropout"": 0.0}",5.0,1.0,110849.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
+220962,LSTM,2.2,"{""hidden"": 32, ""dropout"": 0.2}",7.0,3.0,5409.0,0.001,512.0,Adam,30.0,4.0,BCEWithLogitsLoss(pos_weight),NVIDIA L4
