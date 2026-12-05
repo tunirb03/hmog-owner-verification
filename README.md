@@ -2,7 +2,7 @@
 
 CS171 (Fall 2026) group project, Team Sewing Machine: Ayush Mahajan, Archi Patel, Tunir Bhattacharya.
 
-**Repository:** REPO_URL
+**Repository:** https://github.com/tunirb03/hmog-owner-verification
 
 For each phone owner we train a model that looks at two seconds of accelerometer and gyroscope
 data and decides: owner or stranger. We compare two dummy baselines, logistic regression, KNN,
@@ -74,8 +74,11 @@ Results go to `results_v2/`. Copy them to a bucket with
 
 ## Cloud storage (Google Cloud)
 
-Project `sewingmachine-512700`. The bucket is private (the H-MOG terms forbid sharing the raw data);
-the results in `results/` here are the same files as in the bucket.
+Project `sewingmachine-512700`, bucket `hmog_dataset`:
+https://console.cloud.google.com/storage/browser/hmog_dataset?project=sewingmachine-512700
+
+The bucket is private, because the H-MOG terms forbid sharing the raw data, so the link opens only for
+accounts with access to the project. The files in `results/` here are the same as in the bucket.
 
 | What | Where |
 |---|---|
@@ -99,6 +102,24 @@ python paper/make_numbers.py results/        # writes paper/generated/*.tex and 
 ```
 
 Then compile `paper/main.tex` with the IEEE conference template (for example on Overleaf).
+
+## Contributions
+
+All three authors contributed equally and are joint first authors of the paper.
+
+| # | Contribution | Who |
+|---|---|---|
+| 1 | Proposed using two motion sensors (accelerometer and gyroscope) | Archi Patel |
+| 2 | Refined the approach as the project developed | Tunir Bhattacharya |
+| 3 | Implemented the classical models (logistic regression, KNN, random forest) | Archi Patel |
+| 4 | Implemented the neural networks (MLP, MLP on raw windows, LSTM) | Tunir Bhattacharya |
+| 5 | Set up Google Cloud storage, uploaded the data and created the checkpoints | Ayush Mahajan |
+| 6 | Re-ran the checkpoints and cross-checked the results on the VM | Tunir Bhattacharya |
+| 7 | Presentation and write-up | Ayush Mahajan |
+| 8 | Final checks of the code | Tunir Bhattacharya |
+| 9 | GitHub repository | Ayush Mahajan |
+| 10 | Paper authoring | Ayush Mahajan |
+| 11 | Proofreading of the repository and the paper | Archi Patel |
 
 ## Citation
 
